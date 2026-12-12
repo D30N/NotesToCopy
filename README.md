@@ -51,8 +51,7 @@ Telegram, Instagram or anywhere else.
   on demand from Settings → Check for updates. The APK is downloaded with
   progress, its SHA-256 is verified, and the system installer is launched
   (handling the "install unknown apps" permission). See
-  [Publishing updates](#publishing-updates) — checks only work once the
-  `publish/` folder is uploaded to the website.
+  [Publishing updates](#publishing-updates).
 - Smooth animations throughout: screen/tab transitions, card
   enter/exit/placement, layout switching, drag lift, chip reordering.
 - Unsaved-changes warning in the editor, share sheet from details/overflow,
@@ -102,11 +101,11 @@ app/src/main/java/com/deon/notestocopy/
 ## Publishing updates
 
 The app checks `https://deepakdeon.in/notestocopy/latest.json`. That
-endpoint is **not published yet** — until it is, update checks simply fail
-silently (auto-check) or report "couldn't check" (manual check).
+endpoint is **live** (published 12 Dec 2026 with the 1.1.0 files), so
+in-app update checks work out of the box.
 
-To publish, upload the contents of the `publish/` folder to the website
-under `/notestocopy/`:
+The published files mirror the contents of the `publish/` folder on the
+website under `/notestocopy/`:
 
 ```
 publish/latest.json            -> https://deepakdeon.in/notestocopy/latest.json
