@@ -57,6 +57,17 @@ Telegram, Instagram or anywhere else.
 - Unsaved-changes warning in the editor, share sheet from details/overflow,
   selectable text on the details screen, empty/no-results states.
 
+## Screenshots
+
+| Home (List) | Home (Grid) | Settings |
+|---|---|---|
+| ![Home, list view](screenshots/home-list.png) | ![Home, 2-column grid view](screenshots/home-grid.png) | ![Settings](screenshots/settings.png) |
+
+## Download
+
+- Latest release: https://github.com/D30N/NotesToCopy/releases/latest
+- Direct APK: https://deepakdeon.in/notestocopy/NotesToCopy-1.1.0.apk
+
 ## Architecture
 
 MVVM, single module, Kotlin + Jetpack Compose (Material Design 3).
@@ -185,3 +196,9 @@ Verified on the build machine (JDK 17, Gradle 8.7, AGP 8.5.2, Kotlin 1.9.24):
   (`adb devices` empty), so on-device launch was **not** tested; install
   and smoke-test on a phone (drag reorder, update check) before wider
   distribution.
+
+## License
+
+MIT — see [LICENSE](LICENSE). © Deepak Deon
+
+*This app was made by [Deon](https://deepakdeon.in)*
