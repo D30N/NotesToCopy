@@ -12,8 +12,8 @@ android {
         applicationId = "com.deon.notestocopy"
         minSdk = 26
         targetSdk = 34
-        versionCode = 4
-        versionName = "1.1.2"
+        versionCode = 5
+        versionName = "1.1.3"
     }
 
     // On the build VM a pinned debug keystore is used so every build is

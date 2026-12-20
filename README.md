@@ -8,7 +8,7 @@ any of them to the clipboard with one tap — then paste into WhatsApp,
 Telegram, Instagram or anywhere else.
 
 - Package: `com.deon.notestocopy`
-- Version: 1.1.2 (versionCode 4)
+- Version: 1.1.3 (versionCode 5)
 - Minimum Android: 8.0 (API 26) · Target: Android 14 (API 34)
 - Notes work fully offline, no login, no account. All data stays on the
   device; the only network use is the optional in-app update check.
@@ -66,7 +66,7 @@ Telegram, Instagram or anywhere else.
 ## Download
 
 - Latest release: https://github.com/D30N/NotesToCopy/releases/latest
-- Direct APK: https://deepakdeon.in/notestocopy/NotesToCopy-1.1.2.apk
+- Direct APK: https://deepakdeon.in/notestocopy/NotesToCopy-1.1.3.apk
 
 ## Architecture
 
@@ -120,7 +120,7 @@ website under `/notestocopy/`:
 
 ```
 publish/latest.json            -> https://deepakdeon.in/notestocopy/latest.json
-publish/NotesToCopy-1.1.2.apk  -> https://deepakdeon.in/notestocopy/NotesToCopy-1.1.2.apk
+publish/NotesToCopy-1.1.3.apk  -> https://deepakdeon.in/notestocopy/NotesToCopy-1.1.3.apk
 ```
 
 `latest.json` contains `versionName`, `versionCode`, `apkUrl`, `sha256`
@@ -160,7 +160,7 @@ your file manager if Android asks).
 
 ## Signing note
 
-The APK delivered with this project (1.1.2) is signed with a pinned **debug
+The APK delivered with this project (1.1.3) is signed with a pinned **debug
 keystore** kept on the build machine, so future builds install over it
 without uninstalling. That is fine for personal use/sideloading, but it is
 **not** Play Store release signing. For a store release, create your own

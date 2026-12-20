@@ -1,7 +1,7 @@
 {
-  "versionName": "1.1.2",
-  "versionCode": 4,
-  "apkUrl": "https://deepakdeon.in/notestocopy/NotesToCopy-1.1.2.apk",
-  "sha256": "d68732f0887a37e04e417c20875b8d0cb3623d70743d0b69e0bafdacd94fef99",
-  "changelog": "New app icon and a fresh indigo theme matching it, inside and out."
+  "versionName": "1.1.3",
+  "versionCode": 5,
+  "apkUrl": "https://deepakdeon.in/notestocopy/NotesToCopy-1.1.3.apk",
+  "sha256": "77fc3c3bec44854dceebe243c57c5a6807fa0b22e6ef0765544f639650299394",
+  "changelog": "New app icon, now perfectly fitted in the circle mask."
 }
