@@ -461,7 +461,7 @@ fun CategoryEditorDialog(
                                     Icon(
                                         AppIcons.Check,
                                         contentDescription = "Selected color",
-                                        tint = Brand.Navy,
+                                        tint = Brand.DeepIndigo,
                                         modifier = Modifier.size(18.dp)
                                     )
                                 }

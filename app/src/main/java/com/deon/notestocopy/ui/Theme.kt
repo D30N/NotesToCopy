@@ -12,56 +12,58 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 import com.deon.notestocopy.data.ThemeMode
 
-/** Brand colors: bright yellow primary, dark navy text, soft grey background. */
+/** Brand colors matching the app icon: indigo, lavender and white. */
 object Brand {
-    val Yellow = Color(0xFFFFD21F)
-    val Navy = Color(0xFF14213D)
-    val Ink = Color(0xFF101828)
-    val SoftGrey = Color(0xFFF7F7F5)
-    val LinkBlue = Color(0xFF1565C0)
-    val LinkBlueDark = Color(0xFF8AB4F8)
+    val Indigo = Color(0xFF4B42D6)
+    val DeepIndigo = Color(0xFF1E1A5E)
+    val OnIndigo = Color.White
+    val Lavender = Color(0xFFC9C6F5)
+    val Ink = Color(0xFF17142E)
+    val LavenderBg = Color(0xFFF5F4FF)
+    val LinkBlue = Color(0xFF4B42D6)
+    val LinkBlueDark = Color(0xFFB3AEFF)
 }
 
 private val LightColors = lightColorScheme(
-    primary = Brand.Yellow,
-    onPrimary = Brand.Navy,
-    primaryContainer = Color(0xFFFFF3C4),
-    onPrimaryContainer = Brand.Navy,
-    secondary = Brand.Navy,
+    primary = Brand.Indigo,
+    onPrimary = Brand.OnIndigo,
+    primaryContainer = Color(0xFFE3E1FF),
+    onPrimaryContainer = Color(0xFF241E7A),
+    secondary = Color(0xFF6C63E8),
     onSecondary = Color.White,
-    secondaryContainer = Color(0xFFE8ECF3),
-    onSecondaryContainer = Brand.Navy,
-    tertiary = Color(0xFF7A6A00),
-    background = Brand.SoftGrey,
+    secondaryContainer = Color(0xFFE9E7FF),
+    onSecondaryContainer = Brand.DeepIndigo,
+    tertiary = Color(0xFF5A52C9),
+    background = Brand.LavenderBg,
     onBackground = Brand.Ink,
     surface = Color.White,
     onSurface = Brand.Ink,
-    surfaceVariant = Color(0xFFF0F0EC),
-    onSurfaceVariant = Color(0xFF4A5568),
-    outline = Color(0xFFD8D8D2),
-    outlineVariant = Color(0xFFE4E4DE),
+    surfaceVariant = Color(0xFFECEAFF),
+    onSurfaceVariant = Color(0xFF4E4A75),
+    outline = Color(0xFFC9C6E8),
+    outlineVariant = Color(0xFFDDDAF5),
     error = Color(0xFFB3261E),
     onError = Color.White
 )
 
 private val DarkColors = darkColorScheme(
-    primary = Brand.Yellow,
-    onPrimary = Brand.Navy,
-    primaryContainer = Color(0xFF4A3F00),
-    onPrimaryContainer = Color(0xFFFFF3C4),
-    secondary = Color(0xFFB9C6E4),
-    onSecondary = Brand.Navy,
-    secondaryContainer = Color(0xFF2A3550),
-    onSecondaryContainer = Color(0xFFDCE4F5),
-    tertiary = Brand.Yellow,
-    background = Color(0xFF121212),
-    onBackground = Color(0xFFF2F2F0),
-    surface = Color(0xFF1E1E1E),
-    onSurface = Color(0xFFF2F2F0),
-    surfaceVariant = Color(0xFF2A2A2A),
-    onSurfaceVariant = Color(0xFFB8BDC7),
-    outline = Color(0xFF3A3A3A),
-    outlineVariant = Color(0xFF2E2E2E),
+    primary = Color(0xFFA5A0FF),
+    onPrimary = Color(0xFF1E1A5E),
+    primaryContainer = Color(0xFF3730A3),
+    onPrimaryContainer = Color(0xFFE3E1FF),
+    secondary = Color(0xFFC9C6F5),
+    onSecondary = Brand.DeepIndigo,
+    secondaryContainer = Color(0xFF2E2A6B),
+    onSecondaryContainer = Color(0xFFE9E7FF),
+    tertiary = Color(0xFFB3AEFF),
+    background = Color(0xFF12101F),
+    onBackground = Color(0xFFF1EFFF),
+    surface = Color(0xFF1D1A33),
+    onSurface = Color(0xFFF1EFFF),
+    surfaceVariant = Color(0xFF2A2650),
+    onSurfaceVariant = Color(0xFFC6C2E8),
+    outline = Color(0xFF454078),
+    outlineVariant = Color(0xFF332E63),
     error = Color(0xFFF2B8B5),
     onError = Color(0xFF601410)
 )

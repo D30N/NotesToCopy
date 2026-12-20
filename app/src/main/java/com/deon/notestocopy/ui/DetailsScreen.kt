@@ -141,8 +141,8 @@ fun DetailsScreen(
             Button(
                 onClick = { copyNoteToClipboard(context, note) },
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Brand.Yellow,
-                    contentColor = Brand.Navy
+                    containerColor = Brand.Indigo,
+                    contentColor = Brand.OnIndigo
                 ),
                 shape = RoundedCornerShape(16.dp),
                 modifier = Modifier

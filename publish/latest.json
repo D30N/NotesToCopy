@@ -1,7 +1,7 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 2,
-  "apkUrl": "https://deepakdeon.in/notestocopy/NotesToCopy-1.1.0.apk",
-  "sha256": "f36f2ef1d945e3922baeaa28eb8e8fe12da2d7727f74b11474b0da0e4bb708b2",
-  "changelog": "Drag notes to rearrange them, short category names (Replies, Work, Captions, Useful, Links, Wishes, Address, Payment), fixed app icon, smoother animations and in-app updates."
+  "versionName": "1.1.2",
+  "versionCode": 4,
+  "apkUrl": "https://deepakdeon.in/notestocopy/NotesToCopy-1.1.2.apk",
+  "sha256": "d68732f0887a37e04e417c20875b8d0cb3623d70743d0b69e0bafdacd94fef99",
+  "changelog": "New app icon and a fresh indigo theme matching it, inside and out."
 }

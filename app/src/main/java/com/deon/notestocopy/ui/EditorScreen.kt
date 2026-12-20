@@ -248,8 +248,8 @@ fun EditorScreen(
                         viewModel.saveNote(note) { onDone() }
                     },
                     colors = ButtonDefaults.buttonColors(
-                        containerColor = Brand.Yellow,
-                        contentColor = Brand.Navy
+                        containerColor = Brand.Indigo,
+                        contentColor = Brand.OnIndigo
                     ),
                     shape = RoundedCornerShape(14.dp),
                     modifier = Modifier.weight(1f)

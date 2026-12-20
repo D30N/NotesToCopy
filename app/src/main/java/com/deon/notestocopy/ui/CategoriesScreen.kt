@@ -134,8 +134,8 @@ fun CategoriesScreen(
             Button(
                 onClick = { creating = true },
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Brand.Yellow,
-                    contentColor = Brand.Navy
+                    containerColor = Brand.Indigo,
+                    contentColor = Brand.OnIndigo
                 ),
                 shape = RoundedCornerShape(14.dp),
                 modifier = Modifier

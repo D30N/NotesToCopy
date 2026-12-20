@@ -39,7 +39,7 @@ data class Note(
 data class Category(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val name: String,
-    /** ARGB color value, e.g. 0xFFFFD21F. */
+    /** ARGB color value, e.g. 0xFF4B42D6. */
     val colorArgb: Int,
     /** Optional emoji shown next to the category name. */
     val emoji: String = "",
@@ -55,7 +55,7 @@ enum class ThemeMode { LIGHT, DARK, SYSTEM }
 /** Pastel accent palette offered for categories. */
 object CategoryPalette {
     val colors: List<Int> = listOf(
-        0xFFFFD21F.toInt(), // brand yellow
+        0xFF4B42D6.toInt(), // brand indigo
         0xFFFFB3BA.toInt(), // pastel pink
         0xFFFFDFBA.toInt(), // pastel orange
         0xFFFFFFBA.toInt(), // pastel yellow
@@ -72,7 +72,7 @@ object CategoryPalette {
 
 /** Categories seeded once on first launch (guarded by a DataStore flag). */
 val DEFAULT_CATEGORIES: List<Category> = listOf(
-    Category(name = "Replies", colorArgb = 0xFFFFD21F.toInt(), emoji = "⚡"),
+    Category(name = "Replies", colorArgb = 0xFF4B42D6.toInt(), emoji = "⚡"),
     Category(name = "Personal", colorArgb = 0xFFFFB3BA.toInt(), emoji = "🏠"),
     Category(name = "Work", colorArgb = 0xFFBAE1FF.toInt(), emoji = "💼"),
     Category(name = "Captions", colorArgb = 0xFFD5BAFF.toInt(), emoji = "📱"),

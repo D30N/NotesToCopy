@@ -153,8 +153,8 @@ fun NotesToCopyApp(viewModel: NotesViewModel = viewModel()) {
                     ) {
                         ExtendedFloatingActionButton(
                             onClick = { screen = Screen.Editor(null) },
-                            containerColor = Brand.Yellow,
-                            contentColor = Brand.Navy,
+                            containerColor = Brand.Indigo,
+                            contentColor = Brand.OnIndigo,
                             shape = RoundedCornerShape(18.dp)
                         ) {
                             Icon(AppIcons.Add, contentDescription = null)
